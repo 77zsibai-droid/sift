@@ -1,0 +1,8 @@
+name = "sift"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Secrets (not in this file): run
+#   npx wrangler secret put TMDB_TOKEN
+#   npx wrangler secret put APP_KEY     (optional)
+# For local dev, put them in .dev.vars instead.
